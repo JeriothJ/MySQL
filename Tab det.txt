@@ -1,0 +1,61 @@
+1.product			
+
+prodID(PK)
+prod name
+sellerID(FK)
+MRP
+cateID(FK)					
+stock
+brand
+
+2.seller
+
+sellerID(PK)
+Name 		
+Phone
+Total_Sales
+
+3.Category
+
+CateID(PK)
+Cate Name
+Description
+
+4.Order
+
+orderID(PK)
+Ordernumb
+shipping date
+orderdate
+order amount
+cart_cartID(FK)
+cus_cusID(FK)
+Order status		not null
+
+5.order item
+
+S.No 			Auto increment
+Order_OrderID(FK)
+prod ProdID (FK)
+MRP
+Quantity		check 
+
+6.review
+
+reviewID(PK)
+description
+ratings			check
+prod prodID 		unique
+cust cusID(FK)
+
+7.customer
+
+custID(PK)
+fname
+mname
+lname
+email
+DOB
+phone
+Age
+country			default
